@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bdvrestoration.com/sitemap.xml
